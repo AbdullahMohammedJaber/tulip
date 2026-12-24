@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "827154359239",
+    "project_id": "tulibeecommerce",
+    "storage_bucket": "tulibeecommerce.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:827154359239:android:bad5da0b468cc706452fe2",
+        "android_client_info": {
+          "package_name": "com.onpoint.tulip"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBjmwTQ9CKS_HfPvaAoPlQxNdxGlKjS01I"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
